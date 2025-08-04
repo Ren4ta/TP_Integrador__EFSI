@@ -1,0 +1,22 @@
+.enrollment-button {
+    margin-top: 12px;
+  }
+  
+  .enroll-button {
+    background-color: #6200ea;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  
+  .unenroll-button {
+    background-color: white;
+    color: #6200ea;
+    border: 1px solid #ccc;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  
